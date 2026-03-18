@@ -51,3 +51,4 @@ class LinkedList:
     def search(self, element_data: any):
         # Returns the first node with matching data
         pass
+    
